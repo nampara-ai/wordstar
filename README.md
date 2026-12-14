@@ -98,12 +98,12 @@ cd web && python3 -m http.server 8000
 # now open http://localhost:8000
 ```
 
-WordStar boots straight into its Opening Menu. Your work autosaves *inside the
-browser* automatically. To save copies to your computer, save in WordStar first
-(`Ctrl‑K S`), then click **⬇ Download files** in the top bar and pick the
-documents you want — they're saved as clean, readable text files. (The site
-needs a small local server rather than a `file://` double‑click, because
-browsers won't load WebAssembly off the bare filesystem.) Every Ctrl‑key works
+WordStar boots straight into its Opening Menu. Press `Ctrl‑K`, then `S` to
+save the open document to the DOS drive. **Save drive** keeps those saved files
+in this browser. **Download files** lets you choose a document and download a
+plain-text copy to your computer. Open **DOS tools** for the original emulator
+controls, including its on-screen keyboard. The site needs a local server for
+its WebAssembly bundle. Every Ctrl‑key works
 here too — they're captured before the browser sees them.
 
 ---
